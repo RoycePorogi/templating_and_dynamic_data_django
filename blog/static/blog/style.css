@@ -1,0 +1,45 @@
+
+body {
+    background-color: #f5f5f5;
+    color: #333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.page-header {
+    background-color: #4a86e8;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.page-header h1 {
+    margin: 0;
+}
+
+.content {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.post {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.post h2 {
+    color: #4a86e8;
+}
+
+.post-date {
+    color: #888;
+    font-size: 14px;
+}
+
+.post-text {
+    line-height: 1.6;
+}
